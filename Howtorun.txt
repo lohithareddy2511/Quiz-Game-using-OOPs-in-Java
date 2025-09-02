@@ -1,0 +1,5 @@
+Compile all .java files
+"C:\Program Files\Java\jdk-17\bin\javac.exe" -d ..\..\..\out *.java
+
+Run the program
+"C:\Program Files\Java\jdk-17\bin\java.exe" -cp ..\..\..\out quiz.QuizApp
